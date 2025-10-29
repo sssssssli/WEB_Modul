@@ -1,0 +1,27 @@
+.menu {
+    text-align: center;
+    border-bottom: 1px solid black;
+    border-left: 1px solid black;
+    padding-top: 20px;
+}
+
+.menu_list {
+    list-style: none;
+}
+
+.menu_item {
+    margin-bottom: 10px;
+}
+
+.menu_link {
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.menu_link:hover {
+    color: aliceblue;
+}

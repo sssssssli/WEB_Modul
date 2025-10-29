@@ -1,0 +1,12 @@
+.footer {
+    text-align: center;
+    border-top: 1px solid black;
+    border-right: 1px solid black;
+    padding-top: 30px;
+}
+
+.footer_text {
+    font-size: 18px;
+    font-family: var(--font);
+    font-weight: 300;
+}

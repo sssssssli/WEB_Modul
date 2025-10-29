@@ -1,0 +1,19 @@
+.info {
+    text-align: center;
+    border-bottom: 1px solid black;
+    border-right: 1px solid black;
+}
+
+.info_title {
+    font-size: 24px;
+    font-family: var(--font);
+    font-weight: 400;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.info_text {
+    font-size: 18px;
+    font-family: var(--font);
+    font-weight: 300;
+}
